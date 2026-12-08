@@ -1,1 +1,1 @@
-{"version":"1.2.2","url":"https://github.com/beibeimo-coder/larp-/releases/latest/download/beimo-launcher.exe","notes":"北墨larp测试版 v1.2.2\n\n修复：\n· 云更新检查多源自动切换（raw / jsDelivr / GitHub API），国内超时问题解决\n· 下载加兜底（release 慢就自动换 jsDelivr）\n\n之前版本如果提示「检查失败: HttpClient.Timeout」，更新到这个版本即可。"}
+{"version":"1.2.3","url":"https://github.com/beibeimo-coder/larp-/releases/latest/download/beimo-launcher.exe","notes":"北墨larp测试版 v1.2.3\n\n新增：\n· 启动页「导出日志」按钮（一键打包 logs，方便反馈问题）\n\n修复/优化：\n· 云更新检查多源自动切换（raw / jsDelivr / GitHub API）\n· 下载加兜底"}
