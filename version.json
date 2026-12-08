@@ -1,1 +1,1 @@
-{"version":"1.2.4","url":"https://github.com/beibeimo-coder/larp-/releases/latest/download/beimo-launcher.exe","notes":"北墨larp测试版 v1.2.4"}
+{"version":"1.2.5","url":"https://github.com/beibeimo-coder/larp-/releases/latest/download/beimo-launcher.exe","notes":"北墨larp测试版 v1.2.5\n\n新增：\n· exe 图标换成北墨头像\n\n优化：\n· 云更新检查并行多源（更快）\n· 发布时自动刷新 jsDelivr 缓存"}
