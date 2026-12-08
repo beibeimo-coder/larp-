@@ -1,17 +1,1 @@
-{
-  "version": "1.2.0",
-  "url": "https://github.com/beibeimo-coder/larp-/releases/latest/download/beimo-launcher.exe",
-  "notes": "北墨larp测试版 v1.2.0
-
-新增：
-· 主题切换：红黑 / 蓝黑 / 浅色（关于页，实时生效）
-· 画质预设一键切换：低 / 中 / 高 / 极致
-· 画质配置 导入 / 导出
-· 最小化到托盘（点 X 收进托盘，双击恢复）
-· 侧边栏底部「云更新」按钮
-· DLC 解锁介绍（解锁内容说明）
-
-优化：
-· 自动检测启动器新版本并弹窗提示
-· 更新后自动重启并弹更新通告"
-}
+{"version":"1.2.1","url":"https://github.com/beibeimo-coder/larp-/releases/latest/download/beimo-launcher.exe","notes":"北墨larp测试版 v1.2.1\n\n修复：\n· 新安装的启动器内置云更新地址（无需手动配置）\n· 分发包补齐章节存档（跳序章 / 第二章 / 第三章 / 70% / 100%）\n\n优化：\n· 云更新自动检测更稳定"}
