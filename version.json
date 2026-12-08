@@ -1,1 +1,1 @@
-{"version":"1.2.6","url":"https://github.com/beibeimo-coder/larp-/releases/latest/download/beimo-launcher.exe","notes":"北墨larp测试版 v1.2.6\n\n修复：\n· 自动适配游戏实际的 title ID（data\\7952987A / data\\00000000 等），画质设置现在能正确写进游戏读的 settings.ini\n· 存档目录也按实际 title ID 适配\n\n如果你的游戏是 CYBERLEEK 等重打包版（用 data\\00000000），这个版本起画质调节才会生效。"}
+{"version":"1.2.7","url":"https://github.com/beibeimo-coder/larp-/releases/latest/download/beimo-launcher.exe","notes":"北墨larp测试版 v1.2.7\n\n修复：\n· 云更新替换 exe 时文件名乱码的问题（改用环境变量传路径，纯 ASCII 脚本）\n· 之前更新后出现「无法加载文件/乱码 exe」的，更新到这个版本即可\n\n如果目录里已经有乱码 exe，直接删掉即可。"}
