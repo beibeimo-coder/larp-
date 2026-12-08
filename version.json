@@ -1,5 +1,5 @@
 {
   "version": "1.1.0",
   "url": "https://github.com/beibeimo-coder/larp-/releases/latest/download/beimo-launcher.exe",
-  "notes": "北墨larp测试版 v1.1.0"
+  "notes": "北墨larp测试版 v1.1.0\n\n· 双端支持：N 卡 / AMD 自动选更新渠道\n· 存档管理：章节存档 + 跳序章 + 存档点\n· 版本回退：可回退 larp.exe 旧版本\n· DLC 解锁：一键解锁终极版\n· DLSS5 一键导入 / 卸载\n· GPU 监控悬浮窗\n· 启动器云更新"
 }
