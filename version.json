@@ -1,1 +1,1 @@
-{"version":"1.2.8","url":"https://github.com/beibeimo-coder/larp-/releases/latest/download/beimo-launcher.exe","notes":"北墨larp测试版 v1.2.8\n\n新增：\n· 关于页「自愿赞助」（微信 / 支付宝收款码；本启动器完全免费、公益，不收取任何费用）\n\n修复：\n· 云更新替换 exe 时文件名乱码（改用环境变量传路径，纯 ASCII 脚本，已实测中文路径替换成功）\n· 自动适配游戏实际 title ID（画质写入正确的 settings.ini）"}
+{"version":"1.2.9","url":"https://github.com/beibeimo-coder/larp-/releases/latest/download/beimo-launcher.exe","notes":"北墨larp测试版 v1.2.9\n\n强化赞助码防掉包：\n· 收款码改为编译进代码（base64 数据 + SHA-256 校验），不再以图片文件/资源形式存在，别人替换 exe 里的资源图片无效\n· 校验失败会显示「校验失败」，不会显示他人替换的码\n\n其他：\n· 关于页「自愿赞助」入口（完全免费公益）"}
