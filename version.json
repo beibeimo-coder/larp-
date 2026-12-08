@@ -1,1 +1,1 @@
-{"version":"1.2.3","url":"https://github.com/beibeimo-coder/larp-/releases/latest/download/beimo-launcher.exe","notes":"北墨larp测试版 v1.2.3\n\n新增：\n· 启动页「导出日志」按钮（一键打包 logs，方便反馈问题）\n\n修复/优化：\n· 云更新检查多源自动切换（raw / jsDelivr / GitHub API）\n· 下载加兜底"}
+{"version":"1.2.4","url":"https://github.com/beibeimo-coder/larp-/releases/latest/download/beimo-launcher.exe","notes":"北墨larp测试版 v1.2.4\n\n优化：\n· 云更新检查改为并行多源（jsDelivr / GitHub API / raw 同时请求，最快响应优先），检查更快\n\n之前提示「检查失败/超时」或显示旧版本的，更新到这个版本即可。"}
