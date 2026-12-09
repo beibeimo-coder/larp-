@@ -1,1 +1,1 @@
-{"version":"1.3.7","url":"https://github.com/beibeimo-coder/larp-/releases/latest/download/beimo-launcher.exe","notes":"北墨larp测试版 v1.3.7\n\n修复/优化：\n· 云更新检查改为 GitHub API 优先（不吃 jsDelivr CDN 的旧缓存，不会再显示「远程 1.2.2」）\n· 按钮改名避免混淆：「一键更新」改为「更新游戏内核」（只换 bin\\larp.exe，不重启）；左下角「云更新」改为「更新启动器」（更新启动器本体，会自动重启）\n· 版本回退页加了说明"}
+{"version":"1.3.8","url":"https://github.com/beibeimo-coder/larp-/releases/latest/download/beimo-launcher.exe","notes":"北墨larp测试版 v1.3.8\n\n修复版本显示：\n· 标题栏和「关于」页的版本号现在显示的是【启动器版本】，不再显示游戏内核版本\n· 「关于」页分开显示：启动器版本 v1.3.8 / 游戏内核 v1.3.0\n· 更新卡片显示「内核 vX · 最新 vY」"}
