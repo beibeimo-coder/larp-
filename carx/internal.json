@@ -4,5 +4,5 @@
   "url": "https://api.github.com/repos/beibeimo-coder/larp-/contents/carx/CarX_DEV_Internal.apk?ref=main&v=5",
   "url2": "https://gcore.jsdelivr.net/gh/beibeimo-coder/larp-@main/carx/CarX_DEV_Internal.apk?v=5",
   "notes": "一键接入：外部生成的账号自动同步到内部工具，云端汇总显示",
-  "sha256": "e8624cb4f89440da4cef73f831f59fce0280fee123abb1560d363a4fb63faad3"
+  "sha256": "ed54996a952880d435173acd0e6ca4adb3b4cd42cd980dd10d8fd8b7156363c2"
 }
