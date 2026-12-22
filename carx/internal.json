@@ -1,8 +1,8 @@
 {
-  "versionCode": 4,
-  "versionName": "2.2",
-  "url": "https://api.github.com/repos/beibeimo-coder/larp-/contents/carx/CarX_DEV_Internal.apk?ref=main&v=4",
-  "url2": "https://gcore.jsdelivr.net/gh/beibeimo-coder/larp-@main/carx/CarX_DEV_Internal.apk?v=4",
-  "notes": "云更新：支持在线检查更新、下载安装",
-  "sha256": "d2b8d703bb89e28cc3c14c677b734e905d52aac2839daa4aa73dfb3768315b44"
+  "versionCode": 5,
+  "versionName": "2.3",
+  "url": "https://api.github.com/repos/beibeimo-coder/larp-/contents/carx/CarX_DEV_Internal.apk?ref=main&v=5",
+  "url2": "https://gcore.jsdelivr.net/gh/beibeimo-coder/larp-@main/carx/CarX_DEV_Internal.apk?v=5",
+  "notes": "一键接入：外部生成的账号自动同步到内部工具，云端汇总显示",
+  "sha256": "e8624cb4f89440da4cef73f831f59fce0280fee123abb1560d363a4fb63faad3"
 }
