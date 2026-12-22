@@ -1,8 +1,8 @@
 {
   "versionCode": 2,
   "versionName": "1.1",
-  "url": "https://cdn.jsdelivr.net/gh/beibeimo-coder/larp-@main/carx/CarX_DEV_Generator.apk?v=2",
-  "url2": "https://raw.githubusercontent.com/beibeimo-coder/larp-/main/carx/CarX_DEV_Generator.apk?v=2",
+  "url": "https://fastly.jsdelivr.net/gh/beibeimo-coder/larp-@main/carx/CarX_DEV_Generator.apk?v=2",
+  "url2": "https://gcore.jsdelivr.net/gh/beibeimo-coder/larp-@main/carx/CarX_DEV_Generator.apk?v=2",
   "notes": "云更新已接入：内部工具与外部生成器均支持在线检查更新、下载安装",
-  "sha256": "f58ad693056b3a335e3f07b05f48d4473b139c37b548f44daf207646a045e5a2"
+  "sha256": "917e29c2f4174050e235a5e4f323fb370b1fb3082edd4a60bfbede8b1478aa00"
 }
