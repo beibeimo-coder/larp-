@@ -1,8 +1,8 @@
 {
-  "versionCode": 5,
-  "versionName": "1.4",
-  "url": "https://api.github.com/repos/beibeimo-coder/larp-/contents/carx/CarX_DEV_Generator.apk?ref=main&v=5",
-  "url2": "https://gcore.jsdelivr.net/gh/beibeimo-coder/larp-@main/carx/CarX_DEV_Generator.apk?v=5",
-  "notes": "多设备云端同步：打开即自动上报设备信息，内部工具可查看并长按拉黑/清零次数",
-  "sha256": "dd1081a085b7338de207c1481102b282451f8b97eb139e720f7f9d266dfa0977"
+  "versionCode": 6,
+  "versionName": "1.5",
+  "url": "https://api.github.com/repos/beibeimo-coder/larp-/contents/carx/CarX_DEV_Generator.apk?ref=main&v=6",
+  "url2": "https://gcore.jsdelivr.net/gh/beibeimo-coder/larp-@main/carx/CarX_DEV_Generator.apk?v=6",
+  "notes": "内部工具 v2.5：资源数量自定义+功能解锁；外部生成器 v1.5：解锁功能+资源数量自定义+历史账号查看/复制",
+  "sha256": "e569e9a5ed50c4e90069100eff56fa2f134e099e015ac172e1e3032bb24714ee"
 }
