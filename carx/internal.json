@@ -1,8 +1,1 @@
-{
-  "versionCode": 7,
-  "versionName": "2.5",
-  "url": "https://api.github.com/repos/beibeimo-coder/larp-/contents/carx/CarX_DEV_Internal.apk?ref=main&v=7",
-  "url2": "https://gcore.jsdelivr.net/gh/beibeimo-coder/larp-@main/carx/CarX_DEV_Internal.apk?v=7",
-  "notes": "内部工具 v2.5：资源数量自定义+功能解锁；外部生成器 v1.5：解锁功能+资源数量自定义+历史账号查看/复制",
-  "sha256": "c9097c76e346e87707b4bedc02b8981a439f0f522169b84fd963bc099b44da36"
-}
+{"versionCode": 7, "versionName": "2.5", "url": "https://api.github.com/repos/beibeimo-coder/larp-/contents/carx/CarX_DEV_Internal.apk?ref=main&v=7", "url2": "https://gcore.jsdelivr.net/gh/beibeimo-coder/larp-@main/carx/CarX_DEV_Internal.apk?v=7", "notes": "内部工具 v2.5：资源数量自定义+功能解锁；外部生成器 v1.5：解锁功能+资源数量自定义+历史账号查看/复制", "sha256": "c9097c76e346e87707b4bedc02b8981a439f0f522169b84fd963bc099b44da36"}
