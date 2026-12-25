@@ -1,11 +1,11 @@
 {
-  "versionCode": 9,
-  "versionName": "1.8-fusion",
-  "version": "1.8-fusion",
-  "url": "https://api.github.com/repos/beibeimo-coder/larp-/contents/carx/XcModMerge.apk?ref=main&v=9",
-  "url2": "https://gcore.jsdelivr.net/gh/beibeimo-coder/larp-@main/carx/XcModMerge.apk?v=9",
-  "sha256": "f133b690d12dd27aa7a7d1d436214d64a9ec23b79508ebee211a5955ab378f0f",
-  "size": 10987079,
-  "notes": "修复自动生成小白号 E-1000：装备头像必须拥有 unlock_avatar_N；自动生成时先设头像再检查拥有项；重置俱乐部时清除继承的 club_completed/reward_collected；手动改头像也会补 unlock_avatar_N",
-  "time": "2026-12-25 17:46:12"
+  "versionCode": 10,
+  "versionName": "1.9-fusion",
+  "version": "1.9-fusion",
+  "url": "https://api.github.com/repos/beibeimo-coder/larp-/contents/carx/XcModMerge.apk?ref=main&v=10",
+  "url2": "https://gcore.jsdelivr.net/gh/beibeimo-coder/larp-@main/carx/XcModMerge.apk?v=10",
+  "sha256": "29ce3308d64a59dc57cbe44a276bc1d088c068d7a5bedb82171948bbe78695f9",
+  "size": 10987099,
+  "notes": "继续修复 E-1000：小白号裁剪车辆后残留 car_to_real_estate_slot 指向已删除车辆；cleanStarter 现在会清空 car_to_real_estate_slot",
+  "time": "2026-12-25 17:52:36"
 }
