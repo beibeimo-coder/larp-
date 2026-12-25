@@ -4,8 +4,8 @@
   "version": "1.7-fusion",
   "url": "https://api.github.com/repos/beibeimo-coder/larp-/contents/carx/XcModMerge.apk?ref=main&v=8",
   "url2": "https://gcore.jsdelivr.net/gh/beibeimo-coder/larp-@main/carx/XcModMerge.apk?v=8",
-  "sha256": "cc8a0e9ee035c39dbc4b92f99063ef57deb204e9789d2ed5df13d2510f40ce0c",
-  "size": 10986911,
+  "sha256": "f9c7b7f0e5e0ca72e47c929328f7ac704b98bdb09cfa084a281356c9326a8c50",
+  "size": 10986915,
   "notes": "新增自动生成小白号按钮（批量注册新账号并复制账号密码）；移除迁移到新号、换设备指纹、打开官方申诉按钮；保留云更新、俱乐部一键解锁及全部车辆/外观/Street Pass 精确表情解锁",
-  "time": "2026-12-25 17:20:52"
+  "time": "2026-12-25 17:22:02"
 }
