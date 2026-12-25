@@ -1,11 +1,11 @@
 {
-  "versionCode": 11,
-  "versionName": "1.10-fusion",
-  "version": "1.10-fusion",
-  "url": "https://api.github.com/repos/beibeimo-coder/larp-/contents/carx/XcModMerge.apk?ref=main&v=11",
-  "url2": "https://gcore.jsdelivr.net/gh/beibeimo-coder/larp-@main/carx/XcModMerge.apk?v=11",
-  "sha256": "4c1d0106dcf91c61f5e4cfed0f661ccc80a317b3a0523060b30037d46aa735e7",
-  "size": 10986035,
-  "notes": "继续修复 E-1000：小白号模板 data_version 升级到 81（1.26 最新迁移），并补齐 in_app_chain/car_purchase_offer；已修复 avatar 拥有键、car_to_real_estate_slot 残留引用",
-  "time": "2026-12-25 17:54:20"
+  "versionCode": 12,
+  "versionName": "1.11-fusion",
+  "version": "1.11-fusion",
+  "url": "https://api.github.com/repos/beibeimo-coder/larp-/contents/carx/XcModMerge.apk?ref=main&v=12",
+  "url2": "https://gcore.jsdelivr.net/gh/beibeimo-coder/larp-@main/carx/XcModMerge.apk?v=12",
+  "sha256": "f0de78804de38b3d99e4c89058afac3f54891a80e5c0b2c559b7793750949ca6",
+  "size": 10986047,
+  "notes": "修复 E-1000 根因：小白号必须使用 cars.external=false + 完整车体；自动生成优先内置完整模板，不再使用备份里 external=true 的空白车体",
+  "time": "2026-12-25 18:11:44"
 }
